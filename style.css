@@ -1,0 +1,201 @@
+/* Variables de color y estilos base */
+:root {
+  --bg: #f4f7f9;
+  --surface: #ffffff;
+  --text: #1f2a37;
+  --muted: #4b5563;
+  --primary: #0f766e;
+  --primary-dark: #0b5d56;
+  --whatsapp: #25d366;
+  --whatsapp-dark: #1ebd5d;
+  --radius: 14px;
+  --shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+}
+
+/* Reset ligero y tipografía */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.6;
+}
+
+img {
+  width: 100%;
+  display: block;
+  border-radius: var(--radius);
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+}
+
+/* Cabecera de la página */
+.hero-header {
+  background: linear-gradient(120deg, #0f766e, #1e3a8a);
+  color: #fff;
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+.hero-header h1 {
+  margin: 0;
+  font-size: clamp(1.5rem, 3vw, 2.4rem);
+}
+
+.hero-header p {
+  margin-top: 0.8rem;
+  opacity: 0.95;
+}
+
+/* Secciones generales */
+section {
+  margin: 2.5rem auto;
+}
+
+h2 {
+  margin-bottom: 1.2rem;
+  font-size: clamp(1.3rem, 2.3vw, 1.9rem);
+}
+
+/* Foto principal */
+.hero-image img {
+  width: min(1400px, 100%);
+  margin: 0 auto;
+  max-height: 70vh;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+/* Tarjetas reutilizables */
+.card {
+  background: var(--surface);
+  padding: 1.1rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.features-grid,
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+/* Mapa responsive */
+.map-wrapper {
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.map-wrapper iframe {
+  width: 100%;
+  height: 350px;
+  border: 0;
+}
+
+/* Galería de imágenes */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.9rem;
+}
+
+.gallery-grid img {
+  height: 190px;
+  object-fit: cover;
+}
+
+/* Reseñas */
+.review p {
+  margin-top: 0;
+}
+
+.review cite {
+  color: var(--muted);
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* Botones de acción */
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  justify-content: center;
+  margin-bottom: 3rem;
+}
+
+.btn {
+  text-decoration: none;
+  color: #fff;
+  padding: 0.85rem 1.2rem;
+  border-radius: 999px;
+  font-weight: 700;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+.btn-primary {
+  background: var(--primary);
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+}
+
+.btn-whatsapp {
+  background: var(--whatsapp);
+}
+
+.btn-whatsapp:hover {
+  background: var(--whatsapp-dark);
+}
+
+/* Pie de página */
+.site-footer {
+  background: #0f172a;
+  padding: 1.1rem 0;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.footer-links a {
+  color: #e5e7eb;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 600px) {
+  .hero-header {
+    padding: 2.2rem 1rem;
+  }
+
+  .map-wrapper iframe {
+    height: 280px;
+  }
+
+  .gallery-grid img {
+    height: 160px;
+  }
+}
